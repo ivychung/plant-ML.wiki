@@ -1,1 +1,0 @@
-https://medium.com/@smallfishbigsea/a-walk-through-of-alexnet-6cbd137a5637
