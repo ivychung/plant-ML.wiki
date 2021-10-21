@@ -3,4 +3,4 @@
   * Use Tensorflow keras
 * Tips
   * Use image augmentation to get a bigger dataset
-* [Google's ML Crash Course](https://developers.google.com/machine-learning/crash-course/ml-intro)
+* Google's ML [Crash Course](https://developers.google.com/machine-learning/crash-course/ml-intro)
