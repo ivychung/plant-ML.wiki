@@ -22,3 +22,18 @@
 * Leaf Mold
 * Septoria Leaf Spot
 * Two spotted spider mite
+
+## Diseases that we need a dataset for:
+* Fusarium Wilt
+* Southern bacterial wilt
+* Verticillium Wilt
+* Alternaria Stem Canker
+* Anthracnose
+* Black Mold
+* Botrytis Gray Mold
+* Fusarium Crown and Root Rot
+* Powdery Mildew
+* Southern Blight
+* White Mold
+
+
