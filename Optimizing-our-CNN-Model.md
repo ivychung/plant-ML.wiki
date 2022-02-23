@@ -5,3 +5,6 @@
 ## Fine-tuning the Hyperparameters
 * [Tensorflow Keras Tuner](https://www.tensorflow.org/tutorials/keras/keras_tuner)
 * [scikit-optimize](https://scikit-optimize.github.io/stable/)
+
+## AlexNet Implementation with Custom Dataset
+* [Transfer Learning by Importing Pre-trained AlexNet model](https://towardsdatascience.com/transfer-learning-using-pre-trained-alexnet-model-and-fashion-mnist-43898c2966fb)
