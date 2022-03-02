@@ -5,7 +5,8 @@
 * DL implementation on Jetson Nano
 
 **3/14 - 3/20**
-* Either PH sensor or fruit images?
+* build dataset of PH levels or fruit images
+* Implement the new model of ph levels or fruit images
 
 **3/21 - 3/27**
 * Catch up or other thing
