@@ -3,10 +3,10 @@
 
 **3/7 - 3/13**
 * DL implementation on Jetson Nano
+* ResNet34 implementation
 
 **3/14 - 3/20**
-* build dataset of PH levels or fruit images
-* Implement the new model of ph levels or fruit images
+* Implement Camera system onto Jetson Nano
 
 **3/21 - 3/27**
 * Catch up or other thing
