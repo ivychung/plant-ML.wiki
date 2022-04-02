@@ -1,6 +1,11 @@
 * `source ~/.bashrc` to load bash profile
+
+
 * `mkvirtualenv [environment_name]` Create a Python virtual environment
 * `lsvirtualenv` List virtual environments installed on your system
 * `rmvirtualenv` Remove a virtual environment
 * `workon` Activate a Python virtual environment
 * `deactivate` Exits the virtual environment taking you back to your system environment
+
+Our virtual environment:
+* `workon v_env1`
