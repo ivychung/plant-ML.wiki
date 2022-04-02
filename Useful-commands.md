@@ -1,2 +1,6 @@
-* `source ~/.bashrc` to run the bash setting file
-* `source ~/Python3.7/env/bin/activate` to activate virtual environment 
+* `source ~/.bashrc` to load bash profile
+* `mkvirtualenv` Create a Python virtual environment
+* `lsvirtualenv` List virtual environments installed on your system
+* `rmvirtualenv` Remove a virtual environment
+* `workon` Activate a Python virtual environment
+* `deactivate` Exits the virtual environment taking you back to your system environment
