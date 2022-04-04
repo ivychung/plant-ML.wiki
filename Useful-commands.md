@@ -8,4 +8,7 @@
 * `deactivate` Exits the virtual environment taking you back to your system environment
 
 Our virtual environment:
-* `workon v_env1`
+* `workon v_env3.6`
+
+Use this instead of pip to avoid version conflicts
+python -m pip install
