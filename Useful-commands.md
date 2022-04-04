@@ -11,4 +11,4 @@ Our virtual environment:
 * `workon v_env3.6`
 
 Use this instead of pip to avoid version conflicts
-python -m pip install
+`python -m pip install`
