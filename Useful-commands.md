@@ -13,6 +13,8 @@ Our virtual environment:
 Use this instead of pip to avoid version conflicts
 * `python3.6 -m pip install`
 
+Use this to capture an image
+* `nvgstcapture-1.0 --automate --capture-auto`
 
 Use this for Jetson Nano live-streaming through flask:
 * Run `python3 /home/plantdoctor/project/web_streaming.py` on Jetson Nano, then on your web-browser, go to the Ip address with the port number included
