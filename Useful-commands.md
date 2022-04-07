@@ -16,3 +16,4 @@ Use this instead of pip to avoid version conflicts
 
 Use this for Jetson Nano live-streaming through flask:
 * Run `python3 /home/plantdoctor/project/web_streaming.py` on Jetson Nano, then on your web-browser, go to the Ip address with the port number included
+* If the camera stops working, run `sudo service nvargus-daemon restart` to reset the nvargus-daemon
